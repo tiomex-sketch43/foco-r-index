@@ -1,0 +1,50 @@
+{
+  "n": 2000,
+  "semilla": 20261220,
+  "faltantes": 0,
+  "indice": {
+    "media": 48.49,
+    "de": 22.56,
+    "min": 0.0,
+    "max": 100.0
+  },
+  "subindices": {
+    "F": {
+      "media": 47.44,
+      "de": 29.87,
+      "min": 0.0,
+      "max": 100.0
+    },
+    "O": {
+      "media": 49.71,
+      "de": 29.9,
+      "min": 0.0,
+      "max": 100.0
+    },
+    "C": {
+      "media": 47.14,
+      "de": 29.78,
+      "min": 0.0,
+      "max": 100.0
+    },
+    "R": {
+      "media": 49.66,
+      "de": 29.72,
+      "min": 0.0,
+      "max": 100.0
+    }
+  },
+  "alfa_cronbach_sintetico": 0.806,
+  "pais": {
+    "MX": 883,
+    "ES": 812,
+    "OTRO_HISPANOHABLANTE": 305
+  },
+  "q9": {
+    "INTENTARON_NO_CAI": 398,
+    "NO": 1455,
+    "SI_MAS_DE_UNA_VEZ": 31,
+    "SI_UNA_VEZ": 116
+  },
+  "advertencia": "Datos 100% sintéticos generados por supuestos documentados; no son encuestados, no estiman prevalencia ni validan FOCO-R."
+}
